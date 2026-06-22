@@ -87,3 +87,4 @@ CREATE TABLE public.notifications (
   CONSTRAINT notifications_pkey PRIMARY KEY (id),
   CONSTRAINT notifications_roll_no_fkey FOREIGN KEY (roll_no) REFERENCES public.students(roll_no)
 );
+a
